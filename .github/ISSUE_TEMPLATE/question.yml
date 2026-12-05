@@ -1,0 +1,27 @@
+name: Question
+description: Ask about usage, setup, configuration, or self-hosting.
+title: "question: "
+labels: [question]
+body:
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Area
+      description: Optional — pick the closest match.
+      options:
+        - CLI / Terminal (plurnk)
+        - Web UI (plurnk-web)
+        - Telegram bot (@plurnkbot / self-hosted)
+        - Hosted service (plurnk.ai)
+        - Service / runtime (plurnk-service)
+        - Other / not sure
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context or what you already tried

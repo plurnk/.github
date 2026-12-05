@@ -1,12 +1,24 @@
 name: Feature request
-description: Something plurnk should do.
+description: Suggest a capability or improvement anywhere in Plurnk.
 title: "feat: "
 labels: [enhancement]
 body:
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Area
+      description: Optional — pick the closest match.
+      options:
+        - CLI / Terminal (plurnk)
+        - Web UI (plurnk-web)
+        - Telegram bot (@plurnkbot / self-hosted)
+        - Hosted service (plurnk.ai)
+        - Service / runtime (plurnk-service)
+        - Other / not sure
   - type: textarea
     id: want
     attributes:
-      label: What plurnk should do
+      label: What Plurnk should do
     validations:
       required: true
   - type: textarea

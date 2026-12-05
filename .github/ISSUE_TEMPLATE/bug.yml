@@ -1,23 +1,38 @@
 name: Bug report
-description: Something plurnk does wrong.
+description: Report a bug in Plurnk (CLI, Web UI, Telegram bot, service, or hosted plurnk.ai).
 title: "fix: "
 labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: A vulnerability goes to the Security tab, never a public issue. `/share <folder>` writes the workspace's record; it is unredacted, so review it before attaching.
+      value: >
+        Report security vulnerabilities privately via the **Security** tab — never in a public issue.
+        Report spam, CSAM, or hosted abuse via https://plurnk.ai/report — never in a public issue.
+        If you attach `/share <folder>` output, note it is unredacted and should be reviewed first.
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where did this happen?
+      description: Pick the closest match; we triage across repositories for you.
+      options:
+        - CLI / Terminal (plurnk)
+        - Web UI (plurnk-web)
+        - Telegram bot (@plurnkbot / self-hosted)
+        - Hosted service (plurnk.ai)
+        - Service / runtime (plurnk-service)
+        - Other / not sure
+    validations:
+      required: true
   - type: input
     id: versions
     attributes:
-      label: Versions
-      description: Output of `plurnk-service --version` and `plurnk --version`.
-    validations:
-      required: true
+      label: Versions (if self-hosted)
+      description: Output of `plurnk --version` and `plurnk-service --version`, or leave blank for hosted plurnk.ai.
   - type: input
     id: model
     attributes:
       label: Model route
-      description: The `<provider>/<model>` in use.
+      description: The `<provider>/<model>` in use (if relevant).
   - type: textarea
     id: reproduce
     attributes:
