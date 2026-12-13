@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a bug in Plurnk (CLI, Web UI, Telegram bot, service, or hosted plurnk.ai).
+description: Report a bug in Plurnk (CLI, Web UI, chat bridge, or service).
 title: "fix: "
 labels: [bug]
 body:
@@ -7,7 +7,6 @@ body:
     attributes:
       value: >
         Report security vulnerabilities privately via the **Security** tab — never in a public issue.
-        Report spam, CSAM, or hosted abuse via https://plurnk.ai/report — never in a public issue.
         If you attach `/share <folder>` output, note it is unredacted and should be reviewed first.
   - type: dropdown
     id: surface
@@ -17,8 +16,7 @@ body:
       options:
         - CLI / Terminal (plurnk)
         - Web UI (plurnk-web)
-        - Telegram bot (@plurnkbot / self-hosted)
-        - Hosted service (plurnk.ai)
+        - Chat bridge (plurnkbot)
         - Service / runtime (plurnk-service)
         - Other / not sure
     validations:
@@ -26,8 +24,8 @@ body:
   - type: input
     id: versions
     attributes:
-      label: Versions (if self-hosted)
-      description: Output of `plurnk --version` and `plurnk-service --version`, or leave blank for hosted plurnk.ai.
+      label: Versions
+      description: Output of `plurnk --version` and `plurnk-service --version`.
   - type: input
     id: model
     attributes:
