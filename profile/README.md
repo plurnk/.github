@@ -1,14 +1,11 @@
 # Plurnk
 
-**Put the model in charge of its context, tools, and workflow.**
+> An agentic virtual machine for persistent workspaces and workflows.
 
-Plurnk is an open-source agentic operating environment for local and cloud
-models. A composable operation language lets agents search with globs, regex,
-full text, and structured patterns; curate their own context; and delegate work
-to other agents.
+Plurnk replaces context compaction with ongoing, model-owned context curation; indexes workspaces for bulk exploration and editing across regex, XPath, JSONPath, full text, and tree-sitter symbols; and exposes one persistent runtime over ACPv2, MCP, CLI, terminal, and browser clients.
 
-- **[Use Plurnk](https://github.com/plurnk/plurnk)** — the terminal client and getting started.
-- **[Explore the engine](https://github.com/plurnk/plurnk-service)** — the runtime, language, protocols, and extensions.
-- **[Evaluate it](https://github.com/plurnk/plurnk-bench)** — reproducible benchmarks, comparisons, and evidence.
+- **[Plurnk](https://github.com/plurnk/plurnk)** — CLI, interactive terminal, web entrypoint, and getting started.
+- **[Plurnk Service](https://github.com/plurnk/plurnk-service)** — daemon, virtual machine, contracts, and extensions.
+- **[Plurnk Bench](https://github.com/plurnk/plurnk-bench)** — reproducible benchmarks and evaluation evidence.
 
-MIT licensed. Bring your own model; no Plurnk account required.
+MIT licensed. Bring your own model.
