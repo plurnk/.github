@@ -11,8 +11,7 @@ body:
       options:
         - CLI / Terminal (plurnk)
         - Web UI (plurnk-web)
-        - Telegram bot (@plurnkbot / self-hosted)
-        - Hosted service (plurnk.ai)
+        - Chat bridge (plurnkbot)
         - Service / runtime (plurnk-service)
         - Other / not sure
   - type: textarea

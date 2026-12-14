@@ -3,6 +3,3 @@ contact_links:
   - name: Report a security vulnerability
     url: https://github.com/plurnk/plurnk/security/advisories/new
     about: Privately report a security vulnerability — never open a public issue.
-  - name: Report abuse on hosted plurnk.ai
-    url: https://plurnk.ai/report
-    about: Privately report spam, harassment, CSAM, or infrastructure abuse involving @plurnkbot or hosted workspaces.
