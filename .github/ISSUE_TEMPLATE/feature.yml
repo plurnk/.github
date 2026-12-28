@@ -12,7 +12,9 @@ body:
         - CLI / Terminal (plurnk)
         - Web UI (plurnk-web)
         - Chat bridge (plurnkbot)
+        - Hosted @plurnkbot (plurnk.ai)
         - Service / runtime (plurnk-service)
+        - Book / Docs (plurnk-book)
         - Other / not sure
   - type: textarea
     id: want
