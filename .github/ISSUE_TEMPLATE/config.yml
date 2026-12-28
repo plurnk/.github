@@ -3,3 +3,6 @@ contact_links:
   - name: Report a security vulnerability
     url: https://github.com/plurnk/plurnk/security/advisories/new
     about: Privately report a security vulnerability — never open a public issue.
+  - name: Hosted @plurnkbot & Plurnk Plus account or billing support
+    url: https://plurnk.ai
+    about: For private billing, subscription, or room-account support, email support@plurnk.ai instead of opening a public GitHub issue.
